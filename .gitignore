@@ -1,0 +1,11 @@
+# Arduino 编译产物
+build/
+**/build/
+
+# 本地工具（体积大，不进仓库）
+tools/arduino-cli.exe
+
+# IDE / 系统文件
+.vscode/
+*.log
+Thumbs.db
